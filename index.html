@@ -1,65 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cours complet de developpement web Fullstack - HTML, CSS, PHP, JavaScript, MySQL, Symfony, React, Node, Spring, FastAPI, Docker, DevOps">
+    <meta name="author" content="Yug Merabtene">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <title>Gaming</title>
+    <title>WebDev Fullstack Course - Yug Merabtene</title>
 </head>
 <body>
-<header>
-    <!-- MENU NAVIGATION-->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Gaming Site</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
-                    </li>
+<header class="site-header">
+    <nav class="navbar">
+        <a href="#top" class="logo">WebDev Fullstack</a>
+        <div class="nav-links">
+            <a href="#chapitres">Chapitres</a>
+            <a href="#td-tp">TD &amp; TP</a>
+            <a href="#ressources">Ressources</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<main id="top">
+    <section class="hero">
+        <h1>WebDev Fullstack Course</h1>
+        <p>Du versionning Git aux frameworks modernes, ce cours couvre l'ensemble des competences necessaires pour devenir un developpeur web fullstack autonome.</p>
+        <a href="#chapitres" class="btn">Explorer les chapitres</a>
+    </section>
+
+    <section id="chapitres" class="section">
+        <h2>Chapitres du cours</h2>
+        <div class="grid">
+            <a href="CHAPITRE-01/readme.md"><span class="num">01</span> Versioning &amp; DevOps CI/CD</a>
+            <a href="CHAPITRE-02/readme.md"><span class="num">02</span> Cahier des charges</a>
+            <a href="CHAPITRE-03/readme.md"><span class="num">03</span> Charte graphique</a>
+            <a href="CHAPITRE-04/readme.md"><span class="num">04</span> Gestion de projet</a>
+            <a href="CHAPITRE-05/readme.md"><span class="num">05</span> Analyse &amp; conception (UML/Merise)</a>
+            <a href="CHAPITRE-06/readme.md"><span class="num">06</span> Serveur web</a>
+            <a href="CHAPITRE-07/readme.md"><span class="num">07</span> Domaine &amp; hebergement</a>
+            <a href="CHAPITRE-08/readme.md"><span class="num">08</span> HTML5 &amp; CSS semantique</a>
+            <a href="CHAPITRE-09/readme.md"><span class="num">09</span> Regles de nommage</a>
+            <a href="CHAPITRE-10/readme.md"><span class="num">10</span> Conformite &amp; securite (RGPD)</a>
+            <a href="CHAPITRE-11/readme.md"><span class="num">11</span> SEO</a>
+            <a href="CHAPITRE-12/readme.md"><span class="num">12</span> Bootstrap</a>
+            <a href="CHAPITRE-13/readme.md"><span class="num">13</span> MySQL</a>
+            <a href="CHAPITRE-14/readme.md"><span class="num">14</span> PHP procedural</a>
+            <a href="CHAPITRE-15/readme.md"><span class="num">15</span> JavaScript</a>
+            <a href="CHAPITRE-16/readme.md"><span class="num">16</span> WordPress</a>
+            <a href="CHAPITRE-17/readme.md"><span class="num">17</span> PHP oriente objet</a>
+            <a href="CHAPITRE-18/"><span class="num">18</span> Frameworks modernes</a>
+        </div>
+    </section>
+
+    <section id="td-tp" class="section alt">
+        <h2>Travaux Diriges &amp; Pratiques</h2>
+        <div class="grid two-col">
+            <div>
+                <h3>Travaux Diriges (TD)</h3>
+                <ul class="link-list">
+                    <li><a href="TD/TD-01-PORTFOLIO-PURE-HTML5-CSS3/index.html">TD-01 : Portfolio HTML5/CSS3</a></li>
+                    <li><a href="TD/TD-02-SITE-GAMING-BOOTSTRAP/index.html">TD-02 : Site Gaming Bootstrap</a></li>
+                    <li><a href="TD/TD-03-SBDR-ECOLE/readme.md">TD-03 : SGBD Ecole</a></li>
+                    <li><a href="TD/TD-04-USER-MANAGEMENT-SYS/readme.md">TD-04 : User Management</a></li>
+                    <li><a href="TD/TD-05-CALCULATRICE/readme.md">TD-05 : Calculatrice</a></li>
+                    <li><a href="TD/TD-06-SYMFONY/readme.md">TD-06 : Symfony</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Travaux Pratiques (TP)</h3>
+                <ul class="link-list">
+                    <li><a href="TP/TP-01-PORTFOLIO-HTML5-CSS3.md">TP-01 : Portfolio</a></li>
+                    <li><a href="TP/TP-02-SITE-RESTAURENT-BOOTSTRAP.md">TP-02 : Site Restaurant</a></li>
+                    <li><a href="TP/TP-03-SYS-RESERV-CAL.md">TP-03 : Systeme de reservation</a></li>
+                    <li><a href="TP/TP-04-SOCIAL-NETWORK.md">TP-04 : Reseau social</a></li>
+                    <li><a href="TP/TP-05-FAST-API.md">TP-05 : FastAPI</a></li>
+                    <li><a href="TP/TP-06-APP-GESTION-DE-PROJET.md">TP-06 : Gestion de projet</a></li>
+                    <li><a href="TP/TP-07-iA-JAVASPRING.md">TP-07 : IA &amp; Java Spring</a></li>
+                    <li><a href="TP/TP-08-FINAL.md">TP-08 : Projet final</a></li>
                 </ul>
             </div>
         </div>
-    </nav>
-    <!-- FIN MENU NAVIGATION-->
-</header>
-<!-- Contenu principal du site -->
-<main>
-    <!-- Presentation principale-->
-    <section class="container mt-5">
-        <h1>Site de vente de jeux en ligne</h1>
-        <p>Découvrez les derniers jeux et événements gaming !</p>
-
     </section>
-    <!-- section jeux mis en avant-->
-    <section class="container mt-5">
-        <article class="grid text-center">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-            <img class="img-thumbnail img-hover" src="assets/img/valoriant.jpeg" alt="">
-         <!-- Thumbnails prise ici https://www.eneba.com-->
 
-        </article>
+    <section id="ressources" class="section">
+        <h2>Ressources complementaires</h2>
+        <div class="grid three-col">
+            <a href="QCM/QCM-01.md" class="card"><h3>QCM</h3><p>Questionnaires a choix multiples</p></a>
+            <a href="MISC/web-vuln-security.md" class="card"><h3>Securite web</h3><p>Vulnerabilites et bonnes pratiques</p></a>
+            <a href="MISC/HTTP-SERVER-STATUS-RESPONSE.md" class="card"><h3>Codes HTTP</h3><p>Reference des status de reponse</p></a>
+        </div>
+    </section>
+
+    <section id="contact" class="section alt">
+        <h2>Contact</h2>
+        <p>Concu et maintenu par <strong>Yug Merabtene</strong></p>
+        <p><a href="mailto:yug.merabtene@gmail.com">yug.merabtene@gmail.com</a></p>
+        <p><a href="https://github.com/yugmerabtene/WEBDEV-FULLSTACK-COURSE" target="_blank" rel="noopener">GitHub Repository</a></p>
     </section>
 </main>
 
-<footer class="bg-dark text-white text-center py-3">
-    <p>&copy; 2025 Gaming Site. Tous droits réservés.</p>
+<footer class="site-footer">
+    <p>&copy; 2025 Yug Merabtene - Licence MIT</p>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 </html>
